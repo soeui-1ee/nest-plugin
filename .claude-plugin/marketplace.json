@@ -1,0 +1,12 @@
+{
+  "name": "nest",
+  "owner": { "name": "Nest" },
+  "plugins": [
+    {
+      "name": "nest",
+      "source": "./",
+      "description": "우리집 재무 대시보드 Nest를 claude.ai Artifact로 만들고 가계부·주식·세금 일정을 채워요 (한국 가계용).",
+      "version": "0.1.0"
+    }
+  ]
+}

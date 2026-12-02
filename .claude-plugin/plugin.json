@@ -1,0 +1,8 @@
+{
+  "name": "nest",
+  "version": "0.1.0",
+  "description": "Nest — Claude와 같이 쓰는 우리집 재무 대시보드. 지출·가계부·정기 결제·보유 주식·부동산 계획·평생 재무 시뮬레이션·세금 일정을 나만 보는 claude.ai Artifact 한 페이지로 만들고, 은행·카드 파일과 주식 시세로 채워요.",
+  "author": { "name": "Nest" },
+  "keywords": ["finance", "가계부", "household", "korea", "budget", "retirement", "artifact"],
+  "license": "MIT"
+}
